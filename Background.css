@@ -1,0 +1,26 @@
+div{
+    width: 80%;
+    margin: 0 auto;
+    height: 100px;
+}
+.bgcolor{
+    background-color: lightblue;
+}
+.bgimage{
+    background-image: url('https://www.foxroad.co.nz/cdn/shop/articles/flowers-nature-pictures_700x.jpg?v=1725492833');
+    background-size: cover;
+}
+.bgposition{
+    font-family: initial;
+    color:aliceblue;
+    background-image: url('https://www.foxroad.co.nz/cdn/shop/articles/flowers-nature-pictures_700x.jpg?v=1725492833');
+    background-position: center;
+    height: 350px;
+    background-repeat: no-repeat;
+}
+.gradient1{
+    background: linear-gradient(to right, rgb(93, 81, 165) , rgb(167, 69, 63), (lightcoral));
+}
+.gradient2{
+    background: linear-gradient(to right, rgb(93, 81, 165) , rgb(167, 69, 63), (lightcoral));
+}
